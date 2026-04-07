@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clima - Arapongas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="weather-screen">
+    <div class="sky-overlay"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+
+    <section class="top-content">
+
+      <!-- 🔎 BARRA DE PESQUISA -->
+      <div class="search-box">
+        <input 
+          type="text" 
+          id="cityInput" 
+          placeholder="Pesquisar cidade..."
+        />
+        <button id="searchBtn">🔎</button>
+      </div>
+
+      <h1 id="cityName">Arapongas</h1>
+      <p id="currentDate">--/--/----</p>
+
+      <div class="temp-wrap">
+        <span id="currentTemp">--°</span>
+        <img id="currentIcon" src="" alt="Ícone do clima" />
+      </div>
+
+      <p id="currentDescription">Carregando...</p>
+
+      <p class="minmax-line">
+        <span>MIN: <strong id="minTemp">--°</strong></span>
+        <span>MÁX: <strong id="maxTemp">--°</strong></span>
+      </p>
+    </section>
+
+    <section class="glass-card week-card">
+      <div class="card-title">
+        <span>Média de temperaturas nessa semana</span>
+      </div>
+
+      <div class="week-grid" id="weekList">
+        <!-- preenchido via JS -->
+      </div>
+    </section>
+
+    <section class="glass-card hourly-card">
+      <div class="card-title">
+        <span>Chuva prevista a partir das 18:00 hoje</span>
+      </div>
+
+      <div class="hourly-list" id="hourlyList">
+        <!-- preenchido via JS -->
+      </div>
+    </section>
+
+    <p class="status-message" id="statusMessage"></p>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
